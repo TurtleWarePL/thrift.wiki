@@ -8,4 +8,4 @@ thrift -r --gen cl tutorial.thrift
 ### Specification ###
 
 * [Official whitepaper](https://thrift.apache.org/static/files/thrift-20070401.pdf)
-* [Thrift missing specification](https://erikvanoosten.github.io/thrift-missing-specification/)
+* [Thrift - missing specification (RPC)](https://erikvanoosten.github.io/thrift-missing-specification/)
