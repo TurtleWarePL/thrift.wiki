@@ -1,4 +1,4 @@
-The development is currently done in the `de.setf` branch.
+The development is currently done in the `develop` branch.
 
 ### Thrift docs ###
 
@@ -18,7 +18,7 @@ sys_pref=|The prefix to give ASDF system names. Default: thrift-gen-
 
 These can also be checked with:
 ```
-thrift -help
+thrift --help
 ```
 
 ### Quick tips ###
